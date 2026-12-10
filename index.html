@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link the CSS file -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Superfan</title>
+    <link rel="icon" type="Images/png" href="Images/teen.png" />
+  </head>
+  <body>
+    <!-- children of the body element -->
+    <div class="row1 dark-grey">
+      <div class="topleft_box light_blue center-text custom-font">
+        <h1 class="image-text">Team Titans GO!</h1>
+      </div>
+      <div class="topright_box magenta center-content">
+        <img src="Images/team.png" id="team" />
+        <iframe
+          width="100%"
+          height="100%"
+          src=""
+          title="YouTube video player"
+          class="hidden"
+          id="player"
+        ></iframe>
+      </div>
+    </div>
+    <div class="row2 grey">
+      <div class="container1 light_grey">
+        <div class="column red center-content">
+          <img
+            src="Images/Robin.png"
+            onclick="robinVideo()"
+            class="clickable1"
+            id="ro"
+          />
+        </div>
+        <div class="column pink center-content">
+          <img
+            src="Images/Starfire (1).png"
+            onclick="starVideo()"
+            class="clickable1"
+            id="s"
+          />
+        </div>
+        <div class="column blue center-content">
+          <img
+            src="Images/Cyborg (1).png"
+            onclick="cyborgVideo()"
+            class="clickable1"
+            id="c"
+          />
+        </div>
+        <div class="column dark_green center-content">
+          <img
+            src="Images/Beastboy.png"
+            onclick="beastVideo()"
+            class="clickable1"
+            id="b"
+          />
+        </div>
+        <div class="column purple center-content">
+          <img
+            src="Images/Raven.png"
+            onclick="ravenVideo()"
+            class="clickable1"
+            id="r"
+          />
+        </div>
+      </div>
+      <div class="container2 yellow">
+        <div
+          class="column light_red clickable1 center-text"
+          onclick="robinText()"
+          id="rob"
+        ></div>
+        <div
+          class="column hot_pink clickable1 center-text"
+          onclick="starText()"
+          id="star"
+        ></div>
+        <div
+          class="column light_blue clickable1 center-text"
+          onclick="cyborgText()"
+          id="cy"
+        ></div>
+        <div
+          class="column light_green clickable1 center-text"
+          onclick="beastText()"
+          id="best"
+        ></div>
+        <div
+          class="column light_purple clickable1 center-text"
+          onclick="ravText()"
+          id="rav"
+        ></div>
+      </div>
+    </div>
+    <audio src="sounds/shortclick.wav" id="sound1"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
