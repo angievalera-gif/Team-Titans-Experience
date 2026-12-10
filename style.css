@@ -1,0 +1,143 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  display: block;
+}
+h1 {
+  color: rgb(217, 186, 47);
+}
+
+/* this class specifies shape */
+.row1 {
+  height: 30%;
+  width: 100%;
+  display: flex;
+}
+.row2 {
+  height: 70%;
+  width: 100%;
+  display: block;
+}
+.container1 {
+  height: 80%;
+  width: 100%;
+  display: flex;
+}
+.container2 {
+  height: 20%;
+  width: 100%;
+  display: flex;
+}
+.topright_box {
+  height: 100%;
+  width: 50%;
+}
+.topleft_box {
+  height: 100%;
+  width: 50%;
+  background-image: url("Images/Background.png"); /* The image used */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: cover; /* Resize the background image to cover the entire container */
+}
+.column {
+  height: 100%;
+  width: 20%;
+}
+.clickable1:hover {
+  cursor: pointer;
+  transform: scale(1.04);
+}
+.clickable1:active {
+  transform: scale(0.98);
+}
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.center-text {
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  display: flex;
+}
+img {
+  width: 90%;
+  height: 90%;
+  display: block;
+}
+h1 {
+  font-size: 50px;
+}
+.hidden {
+  display: none;
+}
+/* these classes specify color */
+.light_blue {
+  background-color: #618dbc;
+}
+.magenta {
+  background-color: #ba1758;
+}
+.red {
+  background-color: #eb2d2d;
+}
+.light_red {
+  background-color: #cb5555;
+}
+.pink {
+  background-color: #e71175;
+}
+.hot_pink {
+  background-color: #ff1884;
+}
+.blue {
+  background-color: #2e6fb4;
+}
+.dark_green {
+  background-color: green;
+}
+.light_green {
+  background-color: #3ba43b;
+}
+.purple {
+  background-color: #52217a;
+}
+.light_purple {
+  background-color: #6a3a92;
+}
+.yellow {
+  background-color: #e8e414;
+}
+.dark-grey {
+  background-color: #717070;
+}
+.grey {
+  background-color: #a9a9a9;
+}
+.light_grey {
+  background-color: #d5d2d2;
+}
+/* styles if the screen is 600px or less */
+@media only screen and (max-width: 500px) {
+  .row2 {
+    display: flex;
+  }
+  .container1 {
+    height: 100%;
+    width: 40%;
+    display: block;
+  }
+  .container2 {
+    height: 100%;
+    width: 60%;
+    display: block;
+  }
+  .column {
+    height: 20%;
+    width: 100%;
+  }
+}
