@@ -1,4 +1,3 @@
-# Team-Titans-Experience
 # Teen Titans Go! Interactive Website
 
 ## About the Project
@@ -15,13 +14,15 @@ This is my first front-end website, inspired by *Teen Titans Go!*. The website a
 - CSS
 - Vanilla JavaScript
 
-## Documentation
+## Procces & Documentation 
 Throughout this project, I documented my design and development process, including:
 - Brainstorming and selecting my website theme.
 - Creating designs, mockups, and wireframes.
 - Documenting my interactive features and iterations.
 - Conducting UX testing with 5 users.
 - Using user feedback to improve the website.
+
+See UX Testing + UI Iteration (SuperFan).pdf and SuperFan Iteractive Process Slides.pdf
 
 ## UX Testing
 Feedback from five users helped me improve:
